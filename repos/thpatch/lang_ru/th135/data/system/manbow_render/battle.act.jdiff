@@ -1,0 +1,18 @@
+{
+    "/sprites/20/keyframe/layout/stText": "м",
+    "/sprites/21/keyframe/layout/stText": "д",
+    "/root/nutstream/stream/Functions/5/Literals/16": "Error::Не удалось прочитать заголовок 1 [",
+    "/root/nutstream/stream/Functions/5/Literals/21": "Error::Не удалось прочитать заголовок 2 [",
+    "/root/nutstream/stream/Functions/6/Literals/18": "Отсутствует заголовок 1\\n",
+    "/root/nutstream/stream/Functions/6/Literals/19": "Отсутствует заголовок 2\\n",
+    "/sprites/5/keyframe/layout/stText": "26.05.2013",
+    "/sprites/7/keyframe/layout/stText": " ",
+    "/sprites/8/keyframe/layout/stText": "2013 г.",
+    "/sprites/9/keyframe/layout/stText": " ",
+    "/sprites/17/keyframe/layout/stText": "2013 г.",
+    "/root/nutstream/stream/Functions/6/Literals/12": "Случ. заголовок 1=",
+    "/root/nutstream/stream/Functions/6/Literals/15": "Случ. заголовок 2=",
+    "/sprites/25/stName": "news_目安",
+    "/resources/12/stName": "news_目安",
+    "/resources/12/stTextureName": "data/system/manbow_render/news_目安"
+}

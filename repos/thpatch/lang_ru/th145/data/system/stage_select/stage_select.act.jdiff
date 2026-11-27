@@ -1,0 +1,11 @@
+{
+    "/sprites/3/keyframe/layout/stText": "↑↓: Сменить арену - ←→: Сменить музыку - \\c[160,255,255]Pad1\\c[255,255,255]/Z: OK - \\c[160,255,255]Pad2\\c[255,255,255]/X: Назад - \\c[160,255,255]Pad3\\c[255,255,255]/C: Сменить время суток",
+    "/root/nutstream/stream/Functions/4/Literals/19": "↑↓: Сменить арену - \\c[160,255,255]Pad1\\c[255,255,255]/Z: OK - \\c[160,255,255]Pad2\\c[255,255,255]/X: Отмена",
+    "/root/nutstream/stream/Functions/4/Literals/22": "　\\c[160,255,255]Pad3\\c[255,255,255]/C←→: Сменить время",
+    "/root/nutstream/stream/Functions/4/Literals/34": "ID уровня=",
+    "/root/nutstream/stream/Functions/5/Literals/7": "↑↓: Сменить музыку - \\c[160,255,255]Pad1\\c[255,255,255]/Z: OK - \\c[160,255,255]Pad2\\c[255,255,255]/X: Отмена - \\c[160,255,255]Pad3\\c[255,255,255]/C←→: Сменить набор музыки",
+    "/root/nutstream/stream/Functions/5/Literals/29": "ID уровня=",
+    "/root/nutstream/stream/Functions/5/Literals/42": "BGM вне диапазона:",
+    "/root/nutstream/stream/Functions/7/Literals/27": "BGM вне диапазона:",
+    "/root/nutstream/stream/Functions/7/Literals/16": "Случайная BGM:"
+}

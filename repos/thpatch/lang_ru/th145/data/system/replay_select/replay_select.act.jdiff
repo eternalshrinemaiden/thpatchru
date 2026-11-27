@@ -1,0 +1,35 @@
+{
+    "/sprites/5/keyframe/layout/stText": [
+        "Проиграть повтор",
+        "Удалить повтор",
+        "Назад"
+    ],
+    "/sprites/10/keyframe/layout/stText": "*Нет данных повтора*",
+    "/root/nutstream/stream/Functions/1/Literals/22": "↑↓: Выбор - ←→: Сменить страницу - \\c[160,255,255]Pad1\\c[255,255,255]/Z: Назад - \\c[160,255,255]Pad2\\c[255,255,255]/X: Выход",
+    "/root/nutstream/stream/Functions/7/Literals/5": "↑↓: Сменить",
+    "/root/nutstream/stream/Functions/7/Literals/8": "←→: Сменить страницу",
+    "/root/nutstream/stream/Functions/7/Literals/9": "\\c[160,255,255]Pad1\\c[255,255,255]/Z: OK -",
+    "/root/nutstream/stream/Functions/7/Literals/11": "\\c[160,255,255]Pad2\\c[255,255,255]/X: Выход",
+    "/root/nutstream/stream/Functions/7/Literals/12": "\\c[160,255,255]Pad2\\c[255,255,255]/X: Назад",
+    "/root/nutstream/stream/Functions/7/Literals/38": "Атрибут файла=",
+    "/root/nutstream/stream/Functions/7/Literals/57": [
+        "Проиграть повтор",
+        "Удалить повтор",
+        "Назад"
+    ],
+    "/root/nutstream/stream/Functions/9/Literals/3": "↑↓: Выбор - \\c[160,255,255]Pad1\\c[255,255,255]/Z: OK - \\c[160,255,255]Pad2\\c[255,255,255]/X: Отмена",
+    "/root/nutstream/stream/Functions/9/Literals/8": [
+        "Проиграть повтор",
+        "Удалить повтор",
+        "Назад"
+    ],
+    "/root/nutstream/stream/Functions/9/Literals/40": "Атрибут файла=",
+    "/root/nutstream/stream/Functions/9/Literals/48": "Воспроизвести повтор:",
+    "/root/nutstream/stream/Functions/10/Literals/3": "↑↓: Выбор - \\c[160,255,255]Pad1\\c[255,255,255]/Z: OK - \\c[160,255,255]Pad2\\c[255,255,255]/X: Отмена",
+    "/root/nutstream/stream/Functions/10/Literals/8": [
+        "Удалить этот файл?",
+        "　　 Да",
+        "　　 Нет"
+    ],
+    "/root/nutstream/stream/Functions/10/Literals/40": "Атрибут файла="
+}

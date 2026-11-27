@@ -1,0 +1,90 @@
+{
+    "/sprites/0/keyframe/layout/stText": "A: OK   B: Назад к выбору персонажа   ←→ Выбор",
+    "/sprites/71/keyframe/layout/stText": [
+        "\\c[160,255,255]Pad1\\c[255,255,255]/Z: ОК",
+        "\\c[160,255,255]Pad2\\c[255,255,255]/X: Отмена",
+        "\\c[160,255,255]Pad3\\c[255,255,255]/C: Профиль",
+        "↑↓←→: Выбор"
+    ],
+    "/sprites/75/keyframe/layout/stText": [
+        "\\c[160,255,255]Pad1\\c[255,255,255]/Z: ОК",
+        "\\c[160,255,255]Pad2\\c[255,255,255]/X: Отмена",
+        "\\c[160,255,255]Pad3\\c[255,255,255]/C: Профиль",
+        "↑↓←→: Выбор"
+    ],
+    "/root/nutstream/stream/Functions/2/Literals/27": "Error: Не удалось загрузить изображение [",
+    "/root/nutstream/stream/Functions/5/Literals/3": "Выбор персонажа для режима сетевого поединка\\n",
+    "/root/nutstream/stream/Functions/7/Literals/4": [
+        "\\s[10] ",
+        " ",
+        " ",
+        " ",
+        "\\s[9] ",
+        "\\s[21]\\c[160,255,255]Pad2\\c[255,255,255]/X: Отмена\\n"
+    ],
+    "/root/nutstream/stream/Functions/7/Literals/7": "\\c[255,255,255]↑↓: Выбор\\n",
+    "/root/nutstream/stream/Functions/7/Literals/8": "\\c[255,255,255]↑↓←→: Выбор\\n",
+    "/root/nutstream/stream/Functions/7/Literals/9": "\\c[160,255,255]Pad1\\c[255,255,255]/Z: OK\\n",
+    "/root/nutstream/stream/Functions/7/Literals/11": "\\c[160,255,255]Pad2\\c[255,255,255]/X: Отмена\\n",
+    "/root/nutstream/stream/Functions/7/Literals/12": "\\c[160,255,255]Pad2\\c[255,255,255]/X: Отключиться (зажмите)\\n",
+    "/root/nutstream/stream/Functions/7/Literals/13": "\\c[160,255,255]Pad3\\c[255,255,255]/C: \\c[180,180,180]\\s[20]+ \\s[21]\\c[255,255,255]↑↓←→ Секрет\\n",
+    "/root/nutstream/stream/Functions/7/Literals/14": "\\c[0,255,255]　　　　　[",
+    "/root/nutstream/stream/Functions/7/Literals/19": [
+        "\\c[160,255,255]Pad3\\c[255,255,255]/C: Профиль\\n",
+        "\\c[0,255,255]　　　　　["
+    ],
+    "/root/nutstream/stream/Functions/7/Literals/20": [
+        "\\c[255,255,255]Сетевой профиль \\n",
+        "\\c[0,255,255]　　　　　["
+    ],
+    "/root/nutstream/stream/Functions/7/Literals/34": "\\c[255,255,255]осталось",
+    "/root/nutstream/stream/Functions/7/Literals/35": "Бой",
+    "/root/nutstream/stream/Functions/12/Literals/6": "Покинуть меню",
+    "/root/nutstream/stream/Functions/13/Literals/98": "К\\s[16]лавиат.",
+    "/root/nutstream/stream/Functions/16/Literals/48": "Загрузка палитры:",
+    "/root/nutstream/stream/Functions/18/Literals/27": "Загрузка палитры:",
+    "/root/nutstream/stream/Functions/22/Literals/17": "Цвет 2P=",
+    "/root/nutstream/stream/Functions/22/Literals/16": "Цвет 1P=",
+    "/sprites/45/keyframe/layout/stText": [
+        "Сила",
+        "Скор.",
+        "Дальн.",
+        "Прод.",
+        "Стоимость"
+    ],
+    "/sprites/46/keyframe/layout/stText": [
+        "Сила",
+        "Скор.",
+        "Дальн.",
+        "Прод.",
+        "Стоимость"
+    ],
+    "/sprites/47/keyframe/layout/stText": [
+        "Сила",
+        "Скор.",
+        "Дальн.",
+        "Прод.",
+        "Стоимость"
+    ],
+    "/sprites/59/keyframe/layout/stText": [
+        "Сила",
+        "Скор.",
+        "Дальн.",
+        "Прод.",
+        "Стоимость"
+    ],
+    "/sprites/58/keyframe/layout/stText": [
+        "Сила",
+        "Скор.",
+        "Дальн.",
+        "Прод.",
+        "Стоимость"
+    ],
+    "/sprites/60/keyframe/layout/stText": [
+        "Сила",
+        "Скор.",
+        "Дальн.",
+        "Прод.",
+        "Стоимость"
+    ]
+}

@@ -1,0 +1,35 @@
+{
+    "/sprites/1/keyframe/layout/stText": [
+        "Номер порта",
+        "Разрешить наблюдателей",
+        "",
+        "OK",
+        "Отмена\\r\\n"
+    ],
+    "/sprites/2/keyframe/layout/stText": "Да",
+    "/sprites/7/keyframe/layout/stText": [
+        "--Ожидание подключения соперника--",
+        "(Вы можете отменить, нажав ESC)"
+    ],
+    "/sprites/15/keyframe/layout/stText": [
+        "Предыдущий хост",
+        "Номер порта",
+        "　　　　Вставить из буфера обмена",
+        "",
+        "Соединиться",
+        "\\r\\n"
+    ],
+    "/sprites/17/keyframe/layout/stText": [
+        "Порт ожидания",
+        "Сторонний наблюдатель",
+        "Если соперник в бою",
+        "Только наблюдать",
+        "Информация о повторе"
+    ],
+    "/sprites/18/keyframe/layout/stText": "Разрешить",
+    "/sprites/19/keyframe/layout/stText": "Наблюдать",
+    "/sprites/20/keyframe/layout/stText": "Нет",
+    "/sprites/21/keyframe/layout/stText": "Не сохранять",
+    "/root/nutstream/stream/Functions/5/Literals/81": "Неверный выбор\\n",
+    "/sprites/67/stName": "Стандарт сети 1"
+}

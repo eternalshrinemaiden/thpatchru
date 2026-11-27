@@ -1,0 +1,125 @@
+# ѓwѓ‹ѓvѓЃѓbѓZЃ[ѓW 
+# ђж“Є‚Й#‚НѓRѓЃѓ“ѓg
+# ‹уЌs‚Н–іЋ‹
+
+#0‚P‚Q‚R‚S‚T‚U‚V‚W‚X‚O‚P‚Q‚R‚S‚T‚U‚V‚W‚X
+level:0
+In order to take a picture, Aya's
+camera needs to be charged to 100 percent.
+
+level:0
+You can increase charge speed
+by holding down shoot and focus.
+
+level:0
+You may move the crosshairs by
+holding down the picture button.
+
+level:0
+If a picture does not include the 
+boss, that picture is discarded.
+
+level:0
+You may shoot a picture only to
+get rid of the bullets.
+
+level:0
+You may shoot any number of pictures, but
+a boss will run away after the time limit.
+
+level:0
+You may hit and run with the
+fastest speed in Gensokyo.
+
+level:0
+Sometimes, you should close in on 
+the boss or go behind them.
+
+level:0
+You can erase the bullets around 
+you by pressing shoot for a moment.
+
+level:0
+Basically, the more bullets there 
+are, the higher the score is.
+
+level:0
+The moment the boss spreads out a scarlet
+magic circle is a Shutter Chance!
+
+level:0
+The bigger the bullet is, the higher the 
+score is. Ditto the faster it is.
+
+level:0
+Only successful pictures contribute
+to the total score of the scene.
+
+#0‚P‚Q‚R‚S‚T‚U‚V‚W‚X‚O‚P‚Q‚R‚S‚T‚U‚V‚W‚X
+level:0
+Let's shoot pictures when the 
+boss is shooting.
+Ѓ@
+level:0
+You'll be glad if Aya herself is 
+in a picture.
+
+level:0
+You'll be gladder if both the boss 
+and Aya herself are in a picture.
+
+level:0
+Light particles which appear after 
+shooting bullets recharge the camera.
+
+level:0
+You can get rid of the bullets around you
+by pressing shoot for a moment.
+
+level:0
+Let's close in on the boss
+and shoot a picture.
+Ѓ@
+#0‚P‚Q‚R‚S‚T‚U‚V‚W‚X‚O‚P‚Q‚R‚S‚T‚U‚V‚W‚X
+level:0
+The score of the scene is the 
+total from the successful pictures.
+
+level:0
+The more bullets in the shot,
+the higher the score is.
+
+level:0
+Bonuses are awarded when some 
+conditions are satisfied.
+
+level:0
+Let's utilize the fastest speed in 
+Gensokyo.
+Ѓ@
+level:0
+You should use focused movement 
+when the fastest speed is fatal.
+
+#0‚P‚Q‚R‚S‚T‚U‚V‚W‚X‚O‚P‚Q‚R‚S‚T‚U‚V‚W‚X
+level:0
+Nobody knows the usage of these 
+pictures, except Aya.
+
+level:0
+The reason why Aya doesn't fire 
+bullets is not that she is kind...
+
+level:0
+...but that she doesn't want her bullets 
+to appear in the pictures.
+
+
+
+end
+
+
+
+
+
+          

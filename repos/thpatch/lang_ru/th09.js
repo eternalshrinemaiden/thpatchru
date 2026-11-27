@@ -1,0 +1,3 @@
+{
+	"font": "Pt Sans Narrow"
+}

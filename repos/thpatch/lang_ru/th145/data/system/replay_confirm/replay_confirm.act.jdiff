@@ -1,0 +1,9 @@
+{
+    "/sprites/0/keyframe/layout/stText": "Сохранить повтор?",
+    "/sprites/1/keyframe/layout/stText": [
+        "Да",
+        "Нет"
+    ],
+    "/root/nutstream/stream/Functions/4/Literals/14": "ОК",
+    "/root/nutstream/stream/Functions/4/Literals/22": "Отмена"
+}

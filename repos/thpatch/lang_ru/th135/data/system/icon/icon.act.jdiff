@@ -1,0 +1,10 @@
+{
+    "/root/nutstream/stream/Functions/6/Literals/6": "Error::Файл не существует или его не удаётся открыть [",
+    "/root/nutstream/stream/Functions/6/Literals/13": "Error::Недопустимый размер файла значка [",
+    "/root/nutstream/stream/Functions/6/Literals/14": "Error::Значок с недопустимым расширением [",
+    "/root/nutstream/stream/Functions/6/Literals/21": "Error::Не удалось прочитать файл значка [",
+    "/root/nutstream/stream/Functions/6/Literals/24": "Error::Недопустимое разрешение файла значка [",
+    "/root/nutstream/stream/Functions/8/Literals/5": " ",
+    "/root/nutstream/stream/Functions/5/Literals/6": "Error::Невозможно нумеровать изображения профилей",
+    "/root/nutstream/stream/Functions/5/Literals/14": "Слишком много иконок\\n"
+}

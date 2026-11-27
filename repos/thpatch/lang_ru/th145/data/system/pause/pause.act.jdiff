@@ -1,0 +1,11 @@
+{
+    "/root/nutstream/stream/Functions/4/Literals/3": "↑↓: Выбор - \\c[160,255,255]Pad1\\c[255,255,255]/Z: OK - \\c[160,255,255]Pad2\\c[255,255,255]/X: Отмена",
+    "/root/nutstream/stream/Functions/7/Literals/11": "Назад в игру\\n",
+    "/root/nutstream/stream/Functions/7/Literals/12": "Управление 1P\\n",
+    "/root/nutstream/stream/Functions/7/Literals/13": "Скрыть меню паузы\\n",
+    "/root/nutstream/stream/Functions/7/Literals/15": "Выйти в главное меню\\n",
+    "/root/nutstream/stream/Functions/7/Literals/21": "Управление 2P\\n",
+    "/root/nutstream/stream/Functions/7/Literals/22": "Выйти к выбору персонажа\\n",
+    "/root/nutstream/stream/Functions/7/Literals/28": "К\\s[16]лавиат.",
+    "/sprites/2/keyframe/layout/stText": "Сейчас играет..."
+}
